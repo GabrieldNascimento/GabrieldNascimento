@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="280"
+     viewBox="0 0 1200 280">
+
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B18"/>
+      <stop offset="48%" stop-color="#11152F"/>
+      <stop offset="100%" stop-color="#301A49"/>
+    </linearGradient>
+
+    <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F0E8FF"/>
+      <stop offset="100%" stop-color="#A99BCF"/>
+    </linearGradient>
+
+    <linearGradient id="ornament" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#65518E"/>
+      <stop offset="50%" stop-color="#C6B4E8"/>
+      <stop offset="100%" stop-color="#65518E"/>
+    </linearGradient>
+
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#8971C7" stop-opacity=".25"/>
+      <stop offset="100%" stop-color="#8971C7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="280" fill="url(#sky)"/>
+  <ellipse cx="600" cy="130" rx="480" ry="180" fill="url(#glow)"/>
+
+  <!-- Stars -->
+  <g fill="#E6DFFF">
+    <circle cx="92" cy="54" r="1.5"/>
+    <circle cx="172" cy="115" r="1"/>
+    <circle cx="250" cy="39" r="1.5"/>
+    <circle cx="340" cy="205" r="1"/>
+    <circle cx="430" cy="65" r="1.2"/>
+    <circle cx="510" cy="35" r="1"/>
+    <circle cx="700" cy="52" r="1.2"/>
+    <circle cx="790" cy="210" r="1"/>
+    <circle cx="900" cy="38" r="1.5"/>
+    <circle cx="1010" cy="90" r="1"/>
+    <circle cx="1100" cy="48" r="1.5"/>
+    <circle cx="1140" cy="190" r="1"/>
+    <circle cx="160" cy="220" r="1.2"/>
+    <circle cx="1040" cy="235" r="1.3"/>
+    <circle cx="590" cy="235" r="1"/>
+  </g>
+
+  <!-- Constellation -->
+  <g stroke="#A99BCF" stroke-width="0.8" opacity=".5" fill="none">
+    <path d="M95 150 L130 125 L165 150 L195 115"/>
+    <path d="M990 145 L1020 115 L1050 140 L1090 105"/>
+    <path d="M95 150 L165 150"/>
+  </g>
+
+  <g fill="#D9C9F5">
+    <circle cx="95" cy="150" r="2"/>
+    <circle cx="130" cy="125" r="2"/>
+    <circle cx="165" cy="150" r="2"/>
+    <circle cx="195" cy="115" r="2"/>
+    <circle cx="990" cy="145" r="2"/>
+    <circle cx="1020" cy="115" r="2"/>
+    <circle cx="1050" cy="140" r="2"/>
+    <circle cx="1090" cy="105" r="2"/>
+  </g>
+
+  <!-- Crescent moon -->
+  <path d="M1015 55
+           A28 28 0 1 0 1050 91
+           A22 22 0 0 1 1015 55Z"
+        fill="url(#moon)" opacity=".9"/>
+
+  <!-- Decorative frame -->
+  <g stroke="url(#ornament)" fill="none" stroke-width="1.2">
+    <path d="M70 25 H360 M840 25 H1130"/>
+    <path d="M70 255 H360 M840 255 H1130"/>
+    <path d="M70 25 V48 M70 232 V255"/>
+    <path d="M1130 25 V48 M1130 232 V255"/>
+    <path d="M360 25 Q600 -5 840 25"/>
+    <path d="M360 255 Q600 285 840 255"/>
+  </g>
+
+  <!-- Central ornament -->
+  <g stroke="#A994D2" fill="none" stroke-width="1.2">
+    <path d="M580 35 L600 20 L620 35 L600 50Z"/>
+    <path d="M580 245 L600 230 L620 245 L600 260Z"/>
+    <circle cx="600" cy="35" r="3" fill="#C8B6E9"/>
+    <circle cx="600" cy="245" r="3" fill="#C8B6E9"/>
+  </g>
+
+  <!-- Main title -->
+  <text x="600" y="125"
+        text-anchor="middle"
+        fill="#F0EAFB"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="49"
+        letter-spacing="2">
+    Gabriel do Nascimento
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600" y="165"
+        text-anchor="middle"
+        fill="#B7A9D5"
+        font-family="Georgia, serif"
+        font-size="16"
+        letter-spacing="4">
+    COMPUTER SCIENCE  ·  SOFTWARE &amp; AUTOMATION
+  </text>
+
+  <!-- Small divider -->
+  <g stroke="#8973B4" stroke-width="1">
+    <path d="M465 195 H560"/>
+    <path d="M640 195 H735"/>
+  </g>
+  <path d="M600 187 L608 195 L600 203 L592 195Z"
+        fill="#C6B4E8"/>
+
+</svg>
